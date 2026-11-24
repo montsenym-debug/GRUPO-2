@@ -1,9 +1,7 @@
-# Grupo N
+# Grupo 2
 
-| Nombre | Usuario de GitHub | Papel en el reto 1 |
-|---|---|---|
-| | | Conductor |
-| | | Copiloto |
-| | | Revisor |
+| Mar   | montsenym-debug    | Conductor |
+| Paula | paulapaniagua      | Copiloto  |
+| Rocio | rorayocortes-cloud | Revisor   |
 
-Los papeles rotan en cada reto.
+(Los papeles rotan en cada reto.)
