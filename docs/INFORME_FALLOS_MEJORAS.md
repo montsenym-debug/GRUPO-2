@@ -60,4 +60,4 @@ Un fallo por fila. Gravedad: alta (rompe la traza o puede hacer que no se cuente
 
 ## 7. Uso de IA
 
-Hemos usado IA para entender, no para resolver datos del hospital. Preguntamos cómo funciona `dict.get`, cómo ejecutar el reto desde el terminal de VS Code, cómo configurar `config_local.py` con las rutas, y cómo hacer commit y push. Lo comprobamos con los `assert` y con los valores esperados del Anexo A. No se pasó ningún dato del hospital a la IA.
+Hemos usado IA para entender, no para resolver datos del hospital. Preguntamos sobre dudas que no sabíamos cómo solucionar por nuestra cuenta o  para redactar algún apartado. No se pasó ningún dato del hospital a la IA.
