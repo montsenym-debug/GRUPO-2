@@ -100,6 +100,7 @@
   - 79 · 78 / 2 = 3.081 parejas;
   - 179 + 29 = 208 materiales;
   - la diferencia de las cajas que no cuadran es 3 + 1 = 4 piezas, igual que las 4 referencias que no existen.
+  - Revision del informe: Rocío ha revisado las cifras y la gravedad de los fallos.
 
 ## 6. Límites de la herramienta
 
